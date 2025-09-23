@@ -30,4 +30,4 @@
  - Java 8 ou superior
 
  ## Autor
- Projeto desenvolvido para fins educacionais, baseado nos cursos da Alura.
+ Projeto desenvolvido para fins educacionais, baseado em estudo de caso por Ramon Oliveira.
