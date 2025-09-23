@@ -1,18 +1,33 @@
-## Getting Started
+ # ScreenMatch
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+ ScreenMatch é um projeto Java para gerenciamento de séries, filmes e episódios, com funcionalidades de cálculo de tempo, classificação e recomendações.
 
-## Folder Structure
+ ## Estrutura do Projeto
 
-The workspace contains two folders by default, where:
+ - `src/` - Código-fonte Java
+	- `Principal.java` - Classe principal para execução do programa
+	- `br/com/alura/screenmatch/modelo/` - Modelos de domínio: `Filme`, `Serie`, `Episodio`, `Titulo`
+	- `br/com/alura/screenmatch/modelo/calculos/` - Utilitários de cálculo e recomendação: `CalculadoraDeTempo`, `Classificavel`, `FiltroRecomendacao`
+ - `bin/` - Arquivos compilados (.class)
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+ ## Funcionalidades
+ - Cadastro de filmes, séries e episódios
+ - Cálculo do tempo total de exibição
+ - Sistema de classificação e recomendação
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+ ## Como compilar e executar
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+ 1. Compile os arquivos Java:
+	 ```powershell
+	 javac -d bin src/Principal.java src/br/com/alura/screenmatch/modelo/**/*.java src/br/com/alura/screenmatch/modelo/calculos/*.java
+	 ```
+ 2. Execute o programa principal:
+	 ```powershell
+	 java -cp bin Principal
+	 ```
 
-## Dependency Management
+ ## Requisitos
+ - Java 8 ou superior
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+ ## Autor
+ Projeto desenvolvido para fins educacionais, baseado nos cursos da Alura.
